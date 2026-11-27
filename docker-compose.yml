@@ -1,0 +1,12 @@
+services:
+  task-manager:
+    build: .
+    container_name: task-manager-app
+    ports:
+      - "80:5000"
+    volumes:
+      - task-manager-data:/data
+    restart: unless-stopped
+
+volumes:
+  task-manager-data:
